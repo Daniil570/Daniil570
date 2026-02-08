@@ -20,9 +20,6 @@
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=Daniil570&theme=tokyonight&hide_border=true&cache_seconds=86400" alt="Daniil570's GitHub Streak" width="49%" />
 </p>
-<p align="center">
-  <img height="280em" src="https://github-readme-activity-graph.vercel.app/graph?username=Daniil570&theme=tokyonight&radius=10" alt="Daniil570's Activity Graph" />
-</p>
 
 
 ## 🛠️ Languages & Tools
